@@ -1,0 +1,39 @@
+# Expo / React Native
+node_modules/
+.expo/
+.expo-shared/
+dist/
+web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# Metro / debug
+.npm/
+.metro-health-check*
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+google-services.json
+GoogleService-Info.plist
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Python training artefacts (keep code + template, ignore outputs)
+training/saved_model/
+training/checkpoints/
+training/logs/
+__pycache__/
+*.pyc
+.venv/
+venv/

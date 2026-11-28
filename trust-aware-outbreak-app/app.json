@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Trust-Aware Outbreak Detection",
+    "slug": "trust-aware-outbreak-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "primaryColor": "#0f766e",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#0f766e"
+      },
+      "package": "com.research.trustawareoutbreak"
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    },
+    "plugins": [],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}

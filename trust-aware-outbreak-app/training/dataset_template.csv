@@ -1,0 +1,7 @@
+text,label
+"3 anak mual dan muntah 1 jam setelah makan siang, mohon tindak lanjut",positive
+"Sudah cek 40 anak kelas 1-3, tidak ada gejala sampai hari ini",explicit_negative
+"Selamat pagi, kapan jadwal distribusi minggu depan?",non_report
+"Nihil kasus, semua siswa sehat dan kantin aman",explicit_negative
+"Diare massal di asrama putri sejak semalam, 12 anak",positive
+"Terima kasih infonya pak",non_report
