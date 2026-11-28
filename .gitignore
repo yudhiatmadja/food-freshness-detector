@@ -37,3 +37,9 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+
+# Fitur citra (branch feature/image-freshness-detection): data & model besar, JANGAN commit
+trust-aware-outbreak-app/training/image/data/
+trust-aware-outbreak-app/training/image/saved_model/
+trust-aware-outbreak-app/training/image/checkpoints/
+trust-aware-outbreak-app/assets/model/

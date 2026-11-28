@@ -19,7 +19,15 @@
     "web": {
       "favicon": "./assets/icon.png"
     },
-    "plugins": [],
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Aplikasi memakai foto dari kamera/galeri untuk dokumentasi bukti kesegaran bahan (fitur opsional, on-device).",
+          "cameraPermission": "Aplikasi memakai kamera untuk memotret bahan makanan sebagai bukti laporan (fitur opsional)."
+        }
+      ]
+    ],
     "experiments": {
       "typedRoutes": false
     }

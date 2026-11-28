@@ -8,15 +8,17 @@ import TriageScreen from './src/screens/TriageScreen';
 import ReliabilityScreen from './src/screens/ReliabilityScreen';
 import ExperimentsScreen from './src/screens/ExperimentsScreen';
 import HistoricalScreen from './src/screens/HistoricalScreen';
+import FreshnessScreen from './src/screens/FreshnessScreen';
 import AboutScreen from './src/screens/AboutScreen';
 import { C } from './src/components/ui';
 
-type Tab = 'Lapor' | 'Triase' | 'Histori' | 'Kepercayaan' | 'Eksperimen' | 'Etika';
+type Tab = 'Lapor' | 'Triase' | 'Histori' | 'Citra' | 'Kepercayaan' | 'Eksperimen' | 'Etika';
 
 const TABS: { id: Tab; icon: string }[] = [
   { id: 'Lapor', icon: '📝' },
   { id: 'Triase', icon: '🚨' },
   { id: 'Histori', icon: '📚' },
+  { id: 'Citra', icon: '📷' },
   { id: 'Kepercayaan', icon: '🤝' },
   { id: 'Eksperimen', icon: '🧪' },
   { id: 'Etika', icon: '⚖️' },
@@ -37,6 +39,7 @@ export default function App() {
           {tab === 'Lapor' && <ReportScreen />}
           {tab === 'Triase' && <TriageScreen />}
           {tab === 'Histori' && <HistoricalScreen />}
+          {tab === 'Citra' && <FreshnessScreen />}
           {tab === 'Kepercayaan' && <ReliabilityScreen />}
           {tab === 'Eksperimen' && <ExperimentsScreen />}
           {tab === 'Etika' && <AboutScreen />}
