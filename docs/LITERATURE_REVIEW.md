@@ -7,6 +7,9 @@ full-text** — matriks §11 blueprint baru sah setelah baca paper asli, bukan a
 Kolom "Cek-FT" menandai info yang wajib diverifikasi saat baca penuh (daftar penulis/tahun
 bertanda ⚠️ artinya belum terkonfirmasi dari snippet dan JANGAN dikutip sebelum dicek).
 
+**File PDF:** 10 dari 25 sudah diunduh di `docs/papers/` — lihat `docs/papers/DOWNLOAD_LOG.md`
+(status per paper + DOI/link utk 15 sisanya yg paywall/butuh 1 klik browser).
+
 **Protokol pencarian:** web search dengan query per sisi masalah (truth discovery, crowdsourcing/
 crowdsensing security, food safety & foodborne ML, syndromic surveillance/EWS, kalibrasi).
 Kriteria inklusi: (a) tipe review/survey/systematic review di jurnal, (b) 2021–2026,
