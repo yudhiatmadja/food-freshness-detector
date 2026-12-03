@@ -5,16 +5,16 @@ R04 & R25 berupa salinan arXiv terverifikasi judulnya (versi preprint dari karya
 
 | # | Review | Status | File / Akses |
 |---|---|---|---|
-| R02 | Peng dkk. 2025 | ✅ | R02_Peng2025_TD-crowdsensing.pdf |
-| R04 | Aaqib dkk. 2023 | ✅ preprint | R04_…_ARXIV-PREPRINT.pdf (arXiv:2304.06119; versi jurnal via kampus) |
-| R06 | Cicek & Kantarci 2023 | ✅ | R06_Cicek2023_MCS-disaster.pdf |
-| R12 | Salaris dkk. 2025 | ✅ | R12_Salaris2025_foods-social-media.pdf |
-| R17 | Spector dkk. 2022 | ✅ | R17_Spector2022_syndromic-mass-gathering.pdf |
-| R20 | Hussain-Alkhateeb dkk. 2021 | ✅ | R20_HussainAlkhateeb2021_EWS-vectorborne.pdf |
-| R21 | Morbey dkk. 2024 | ✅ | R21_Morbey2024_syndromic-England-25y.pdf (salinan repositori UEA) |
-| R22 | Liscano dkk. 2025 | ✅ | R22_Liscano2025_social-media-early-warning.pdf |
-| R24 | Gawlikowski dkk. 2023 | ✅ | R24_Gawlikowski2023_uncertainty-DNN.pdf (salinan repositori DLR) |
-| R25 | Silva Filho dkk. 2023 | ✅ preprint | R25_…_ARXIV.pdf (arXiv:2112.10327; versi jurnal via kampus) |
+| R02 | Peng dkk. 2025 | ✅ | A Survey on Truth Discovery in Crowdsensing (2025).pdf |
+| R04 | Aaqib dkk. 2023 | ✅ preprint | IoT Trust and Reputation - A Survey and Taxonomy (2023) [ARXIV PREPRINT].pdf (arXiv:2304.06119; versi jurnal via kampus) |
+| R06 | Cicek & Kantarci 2023 | ✅ | Use of Mobile Crowdsensing in Disaster Management - Systematic Review (2023).pdf |
+| R12 | Salaris dkk. 2025 | ✅ | Foodborne Event Detection Based on Social Media Mining - A Systematic Review (2025).pdf |
+| R17 | Spector dkk. 2022 | ✅ | Syndromic Surveillance Systems for Mass Gatherings - A Scoping Review (2022).pdf |
+| R20 | Hussain-Alkhateeb dkk. 2021 | ✅ | Early Warning Systems for Chikungunya Dengue Malaria Yellow Fever Zika - What Is the Evidence (2021).pdf |
+| R21 | Morbey dkk. 2024 | ✅ | From Fax to Secure File Transfer Protocol - 25-Year Evolution of Real-Time Syndromic Surveillance in England (2024).pdf (salinan repositori UEA) |
+| R22 | Liscano dkk. 2025 | ✅ | Early Warning of Infectious Disease Outbreaks Using Social Media and Digital Data - A Scoping Review (2025).pdf |
+| R24 | Gawlikowski dkk. 2023 | ✅ | A Survey of Uncertainty in Deep Neural Networks (2023).pdf (salinan repositori DLR) |
+| R25 | Silva Filho dkk. 2023 | ✅ preprint | Classifier Calibration - A Survey on How to Assess and Improve Predicted Class Probabilities (2023) [ARXIV].pdf (arXiv:2112.10327; versi jurnal via kampus) |
 | R01 | Wang dkk. 2025 (IEEE) | ⬇️ manual | Paywall IEEE — DOI: 10.1109/TBDATA.2024.3423677 (akses kampus) |
 | R03 | Hasan dkk. 2022 (ACM, free access) | ⬇️ manual | 1 klik di browser: doi.org/10.1145/3490236 (bot diblokir, browser bisa) |
 | R05 | Suhag & Jha 2023 (Elsevier) | ⬇️ manual | Paywall — J. Syst. Archit. 142:102952 (akses kampus) |
